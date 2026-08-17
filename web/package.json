@@ -1,0 +1,31 @@
+{
+  "name": "box-entry-sequence-analysis",
+  "version": "1.0.0",
+  "description": "Interfaz web para explorar patrones de entrada al area rival.",
+  "private": true,
+  "scripts": {
+    "generate:bepro": "node scripts/run-python.mjs ../scripts/generar_bepro_videos_frontend.py",
+    "generate:stats": "node scripts/run-python.mjs ../scripts/generar_estadisticas_frontend.py",
+    "predev": "npm run generate:bepro && npm run generate:stats",
+    "dev": "vite --host 127.0.0.1",
+    "prebuild": "npm run generate:bepro && npm run generate:stats",
+    "build": "vite build",
+    "build:vercel": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "module",
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "d3-scale": "^4.0.2",
+    "d3-shape": "^3.2.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-router-dom": "^7.15.0",
+    "vite": "^8.0.11"
+  }
+}

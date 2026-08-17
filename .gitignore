@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+
+node_modules/
+dist/
+*.local
+
+# Datos y medios: este repositorio no distribuye datos del club.
+# frontendStats.json se regenera con scripts/generar_datos_demo.py
+data/
+videos_bepro/
+videos_pitch_control_apoyos/
+videos_pitch_control_apoyos_pro/
+jugadores_fotos/
+!web/src/data/
+!web/src/data/frontendStats.json

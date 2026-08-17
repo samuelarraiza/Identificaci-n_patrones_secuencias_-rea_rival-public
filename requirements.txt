@@ -1,0 +1,11 @@
+requests
+pandas
+numpy
+matplotlib
+mplsoccer
+scikit-learn
+seaborn
+plotly
+dash
+streamlit
+imageio-ffmpeg
